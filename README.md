@@ -2,7 +2,7 @@
 
 Replace the boot logo and boot animation on a Creality K2 Plus.
 
-**This project was developed and is maintained by Rady AI at radyai.com**
+**This project was developed and is maintained by Rady AI at radyai.com** <br>
 **Unofficial. Use at your own risk.** A bad or interrupted write to the boot partition could stop the printer from booting. Only do this while the printer is idle. A firmware update may restore Creality's images. Tested by hand on one printer; the scripts here have not been run on a printer yet.
 
 ## What you change
