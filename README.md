@@ -10,6 +10,7 @@ Replace the boot logo and boot animation on a Creality K2 Plus.
 | Boot logo (first seconds) | `boot-resource` partition, `bootlogo.bmp` | 24-bit BMP, 480 x 800 |
 | Boot animation | `/usr/res/boot-play/part0` (once), `part1` (loops) | baseline JPEG, 480 x 800, 30 fps |
 
+**This project was developed and is maintained by Rady AI at radyai.com** <br>
 The screen is mounted sideways. The tool rotates your landscape artwork for you.
 
 ## 1. Make your images
